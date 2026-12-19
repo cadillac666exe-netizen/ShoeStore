@@ -1,0 +1,22 @@
+﻿<Window x:Class="ShoeStore.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Вход" Height="250" Width="400" WindowStartupLocation="CenterScreen">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <TextBlock Text="Логин:"/>
+        <TextBox x:Name="LoginTB" Grid.Row="1" Margin="0,0,0,10"/>
+        <TextBlock Text="Пароль:" Grid.Row="2"/>
+        <PasswordBox x:Name="PasswordPB" Grid.Row="3" Margin="0,0,0,10"/>
+        <StackPanel Grid.Row="4" Orientation="Horizontal">
+            <Button Content="Войти" Width="100" Click="Login_Click" Margin="0,0,10,0"/>
+            <Button Content="Войти как гость" Width="150" Click="Guest_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
